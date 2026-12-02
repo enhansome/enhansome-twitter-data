@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-30T19:32:52.407Z",
+    "last_updated": "2026-12-02T03:10:13.675Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Twitter datasets and related resources.",
@@ -10,7 +10,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-05-29T10:22:38Z",
-      "open_issues": 10,
+      "open_issues": 11,
       "owner": "shaypal5",
       "repo": "awesome-twitter-data",
       "stars": 1139,
